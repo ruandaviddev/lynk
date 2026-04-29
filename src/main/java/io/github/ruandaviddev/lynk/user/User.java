@@ -1,28 +1,22 @@
 package io.github.ruandaviddev.lynk.user;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.Setter;
+import jakarta.persistence.*;
+import lombok.*;
+
+import java.util.UUID;
 
 @Getter
 @Setter
 @AllArgsConstructor
-
+@NoArgsConstructor
+@Builder
 @Entity
+@Table(name = "tb_users")
 public class User {
-
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private Long id;
+    private UUID id;
     private String name;
     private String email;
     private String password;
-
-    public User() {
-
-    }
 }
