@@ -1,0 +1,2 @@
+-- INSERT INTO tb_users (id, name, email, password) VALUES (1,'João', 'joao@email.com', '123');
+-- INSERT INTO tb_users (id, name, email, password) VALUES (2,'Maria', 'maria@email.com', '123');
